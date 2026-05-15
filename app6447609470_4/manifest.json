@@ -1,0 +1,18 @@
+{
+  "source_url": "https://adinsights-1258892624.oss-accelerate.aliyuncs.com/htmls/2026/2/11/x_html_e638f9c66e2814a8e187824102bb5e54.html?Expires=1778524559&OSSAccessKeyId=LTAI5tHWzf4ZNhfdSN9byaJb&Signature=oXP%2BHLeZAHOp07ePxUPPAsQYEr0%3D&preview=true&previewlayer=0",
+  "fetched_at": "2026-05-11T21:37:17.398602",
+  "html_size": 627,
+  "html_content_type": "text/html",
+  "html_inline_only": false,
+  "resources": [
+    {
+      "ref": "https://res1.applovin.com/o2e5381e/624f343a01439b27c2ecc4aa545fb42cf949629c_v1_js_load.js",
+      "url": "https://res1.applovin.com/o2e5381e/624f343a01439b27c2ecc4aa545fb42cf949629c_v1_js_load.js",
+      "local": "71d4ee_624f343a01439b27c2ecc4aa545fb42cf949629c_v1_js_load.js",
+      "size": 4536164,
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "index_html": "index.html",
+  "rewrite_count": 1
+}

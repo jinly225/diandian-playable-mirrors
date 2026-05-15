@@ -1,0 +1,51 @@
+{
+  "source_url": "https://adinsights-1258892624.oss-accelerate.aliyuncs.com/htmls/zip/2024/10/19/6c3d4d5ccb5d68cd8cba410319d907a3/m_en_DW_JWisnp8v4_ios_ty/m_en_DW_JWisnp8v4_ios_ty.html?Expires=1778561278&OSSAccessKeyId=LTAI5tHWzf4ZNhfdSN9byaJb&Signature=HsFFQawHMyIxVReyhwR9%2FZr98ow%3D&preview=true&previewlayer=0",
+  "fetched_at": "2026-05-12T07:48:19.767618",
+  "html_size": 7466338,
+  "html_content_type": "text/html",
+  "html_inline_only": false,
+  "resources": [
+    {
+      "ref": "js/dynamic-loader.js",
+      "url": "https://adinsights-1258892624.oss-accelerate.aliyuncs.com/htmls/zip/2024/10/19/6c3d4d5ccb5d68cd8cba410319d907a3/m_en_DW_JWisnp8v4_ios_ty/js/dynamic-loader.js",
+      "local": "6efdc4_dynamic-loader.js",
+      "size": 2012,
+      "content_type": "application/javascript"
+    },
+    {
+      "ref": "js/mtg-offline-package.js",
+      "url": "https://adinsights-1258892624.oss-accelerate.aliyuncs.com/htmls/zip/2024/10/19/6c3d4d5ccb5d68cd8cba410319d907a3/m_en_DW_JWisnp8v4_ios_ty/js/mtg-offline-package.js",
+      "local": "f3d672_mtg-offline-package.js",
+      "size": 11746,
+      "content_type": "application/javascript"
+    },
+    {
+      "ref": "js/mw_config.js",
+      "url": "https://adinsights-1258892624.oss-accelerate.aliyuncs.com/htmls/zip/2024/10/19/6c3d4d5ccb5d68cd8cba410319d907a3/m_en_DW_JWisnp8v4_ios_ty/js/mw_config.js",
+      "local": "476ae8_mw_config.js",
+      "size": 15608,
+      "content_type": "application/javascript"
+    },
+    {
+      "ref": "js/package-loading.js",
+      "url": "https://adinsights-1258892624.oss-accelerate.aliyuncs.com/htmls/zip/2024/10/19/6c3d4d5ccb5d68cd8cba410319d907a3/m_en_DW_JWisnp8v4_ios_ty/js/package-loading.js",
+      "local": "8356c0_package-loading.js",
+      "size": 67701,
+      "content_type": "application/javascript"
+    },
+    {
+      "ref": "js/web-audio-check.js",
+      "url": "https://adinsights-1258892624.oss-accelerate.aliyuncs.com/htmls/zip/2024/10/19/6c3d4d5ccb5d68cd8cba410319d907a3/m_en_DW_JWisnp8v4_ios_ty/js/web-audio-check.js",
+      "local": "e2f7c2_web-audio-check.js",
+      "size": 1936,
+      "content_type": "application/javascript"
+    }
+  ],
+  "mintegral_shim_applied": true,
+  "mintegral_fingerprints": [
+    "mtg-offline-package",
+    "mw_config"
+  ],
+  "index_html": "index.html",
+  "rewrite_count": 5
+}

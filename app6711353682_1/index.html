@@ -1,0 +1,118 @@
+<!DOCTYPE html><html><head><script>
+/* ★ 本地化 shim — Mintegral / Luna / PlayableFactory playable     (v3: 2026-05-12)
+ *
+ * 卡 "Loading Playable Ads" 的根因 + 修复策略:
+ *
+ * 1. Splash 是本地 package-loading.js 创建的 <div id="mtg-package-loading">,
+ *    监听 document 上的 "PLAYABLE:gameStart" 事件,收到才 removeLoading()。
+ *
+ * 2. 触发链:MTG_OFFLINE_PACKAGE.init() → showView() → triggerGameStart()
+ *    → 等 OFFLINE_GAMEREADY → dispatch PLAYABLE:gameStart。
+ *
+ * 3. 移动 SDK 里 webviewshow 由 webview 主动 fire,本地 file:// 不会;
+ *    而且默认条件下 init() 自身也不会被调:
+ *      `MUTIL_ONLINE && gameReady ? setTimeout(init,5e3) : MUTIL_ONLINE||gameReady||init()`
+ *    脚本自己定义 gameReady=function,所以 `||` 短路在 gameReady,init() 永远不调。
+ *
+ * 4. 即使 init() 跑了,webviewshow 监听器 `MUTIL_ONLINE||MW_INIT||showView()` 也会因
+ *    MUTIL_ONLINE 而短路 showView。但 PF 的游戏 render 路径**必须** MUTIL_ONLINE=true
+ *    才激活(否则 canvas 一直空白)。
+ *
+ * 修复:
+ *   a) MUTIL_ONLINE=true   → PF render 路径激活,游戏正常 PixiJS 渲染
+ *   b) OFFLINE_GAMEREADY=true → triggerGameStart 立即 dispatch,不轮询
+ *   c) 不设 MW_INIT       → 让流程不被短路
+ *   d) stub WindVane.call  → init() 里 RewardJs/VideoBridge 调用不抛错
+ *   e) 主动调 init() + showView() → 绕开 webviewshow,直接走完正确流程
+ *      (因 MUTIL_ONLINE=true,webviewshow 已经短路掉 showView,所以必须直接调)
+ */
+(function () {
+  window.MUTIL_ONLINE = true;          // PF 游戏 render 路径需要
+  window.OFFLINE_GAMEREADY = true;     // triggerGameStart 立即 fire
+  // 注意:不要设 MW_INIT;也不要预设 window.gameReady(mtg-offline-package 自己会设)
+  if (!window.WindVane) {
+    window.WindVane = {
+      isAvailable: 1,
+      call: function (svc, method, data, onSuc) {
+        try { onSuc && setTimeout(function () { onSuc({}); }, 0); } catch (_) {}
+      },
+      fireEvent: function () {},
+      getParam: function () { return ""; },
+      setData: function () {},
+      onSuccess: function () {},
+      onFailure: function () {},
+      getDeviceVersion: function () { return { device: "ios", version: "17.0" }; },
+    };
+  }
+  function bootstrap() {
+    // 1) 主动调 init():注册副作用 + 设 MW_CONFIG.endScreenInfo / VideoBridgeData
+    if (window.MTG_OFFLINE_PACKAGE && window.MTG_OFFLINE_PACKAGE.init) {
+      try { window.MTG_OFFLINE_PACKAGE.init(); } catch (_) {}
+    }
+    // 2) 直接调 showView() — webviewshow 监听器因 MUTIL_ONLINE=true 已被短路,
+    //    所以必须自己来。showView → triggerGameStart → dispatch PLAYABLE:gameStart →
+    //    package-loading 的 removeLoading() 摘掉 splash → 游戏可见。
+    if (window.MTG_OFFLINE_PACKAGE && window.MTG_OFFLINE_PACKAGE.showView) {
+      try { window.MTG_OFFLINE_PACKAGE.showView(); } catch (_) {}
+    } else {
+      // 兜底:连 MTG_OFFLINE_PACKAGE 都没有就直接 fire PLAYABLE:gameStart
+      try { document.dispatchEvent(new Event("PLAYABLE:gameStart")); } catch (_) {}
+    }
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () { setTimeout(bootstrap, 500); });
+  } else {
+    setTimeout(bootstrap, 500);
+  }
+})();
+</script>
+<base href="./">
+    <meta charset="UTF-8"/>
+    <meta name="copyright" content="playsmart"/>
+    <meta name="projectId" content="zribbju199"/>
+    <meta name="template-version" content=""/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="viewport" content="width=device-width,user-scalable=no"/>
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="apple-mobile-web-app-title" content="libProject"/>
+    <title>Mintegral Interactive Ad</title>
+</head>
+<body mark="mobvista"><script src="476ae8_mw_config.js"></script>
+<script src="8356c0_package-loading.js"></script>
+<script src="6efdc4_dynamic-loader.js"></script>
+<script src="f3d672_mtg-offline-package.js"></script>
+
+    <script src="1d3629_globalUrlMap.js"></script>
+    <script src="8807d6_phaser.min.js"></script>
+    <script src="2206ea_webfontloader.js"></script>
+    <script src="8338f2_qc-core-min.js"></script>
+    <script src="b84d25_qc-webgl.js"></script>
+    <script src="4802b9_PlaySmartEditorData.js"></script>
+    <script src="a637bf_picDesc.js"></script>
+    <script src="a5a0cf_data.js"></script>
+    <script src="f82aa0_assetCountMap.js"></script>
+    <script src="c622cf_game-scripts.min.js"></script>
+
+
+    <style>
+        html,
+        body {padding: 0;margin: 0;width: 100%;height: 100%;}
+    </style>
+    <div style="overflow:hidden;padding:0;margin:0;width:100%;height:100%;">
+        <div id="gameDiv" style="position:relative;"></div>
+    </div>
+    <script src="d9df32_qc-loading-debug.js"></script>
+    <script>
+        // 跳转场景逻辑
+        document.addEventListener('PLAYABLE:switchScene', function (customEvent) {
+            // 需要跳转的场景
+            const scene = String(customEvent.detail.scene)
+            // 素材跳转逻辑， 因为涉及到玩法场景和全局场景，需要通过 ps.GameState.SCENECHANGE 来切换场景
+            ps.mainState.dispatch(ps.GameState.SCENECHANGE, scene);
+        })
+    </script>
+    <script>qici.config.useLanguages = true;</script> 
+<script src="4a54e9_languagesMgr.js"></script>
+
+</body></html>

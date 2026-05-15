@@ -1,0 +1,26 @@
+{
+  "source_url": "https://adinsights-1258892624.oss-accelerate.aliyuncs.com/htmls/2025/9/23/x_html_c8ec96b766a3e20b12342dc67ac17819.html?Expires=1778560950&OSSAccessKeyId=LTAI5tHWzf4ZNhfdSN9byaJb&Signature=ben4FTBX9zoyGrHN9N9Zj9wXSWc%3D&preview=true&previewlayer=0",
+  "fetched_at": "2026-05-12T07:43:25.685812",
+  "html_size": 1612,
+  "html_content_type": "text/html",
+  "html_inline_only": false,
+  "resources": [
+    {
+      "ref": "https://assets.axon.ai/o6f420c1/84a7f3a207915caad70198906cd2a9e84dfe8d5a_v1_js_load.js",
+      "url": "https://assets.axon.ai/o6f420c1/84a7f3a207915caad70198906cd2a9e84dfe8d5a_v1_js_load.js",
+      "local": "ccd7ff_84a7f3a207915caad70198906cd2a9e84dfe8d5a_v1_js_load.js",
+      "size": 4989118,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "ref": "https://oversea-playable-public-resource.oss-cn-hongkong.aliyuncs.com/htmls/ironsource_new/dapi.js",
+      "url": "https://oversea-playable-public-resource.oss-cn-hongkong.aliyuncs.com/htmls/ironsource_new/dapi.js",
+      "local": "2fe3fd_dapi.js",
+      "size": 8091,
+      "content_type": "application/javascript"
+    }
+  ],
+  "mintegral_shim_applied": false,
+  "index_html": "index.html",
+  "rewrite_count": 2
+}

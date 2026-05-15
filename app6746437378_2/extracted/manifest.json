@@ -1,0 +1,493 @@
+{
+  "mirror_dir": "/Users/onepiece/Desktop/点点/点点数据竞品分析表/试玩素材/镜像/app6746437378_2",
+  "sources": [
+    "index.html",
+    "9926df_6d6c0c05f4657f2a1407670927a515d81e3f0630_v1_js_load.js",
+    "9926df_6d6c0c05f4657f2a1407670927a515d81e3f0630_v1_js_load.js::al_renderHtml.html"
+  ],
+  "images": [
+    {
+      "file": "001_asset.png",
+      "mime": "image/png",
+      "size": 113414,
+      "sha1": "30a22d0009",
+      "context_tail": "\\r\\n  <!-- 康康的模板样式 -->\\r\\n  <style>\\r\\n    * {\\r\\n      marg"
+    },
+    {
+      "file": "002_asset.png",
+      "mime": "image/png",
+      "size": 59287,
+      "sha1": "d8b8361589",
+      "context_tail": "w4\\/hr805doj+9nt1v99l1mw2zrf0p6x029qjz7lyp+vru++y0u8d7qc4asd"
+    },
+    {
+      "file": "003_asset.png",
+      "mime": "image/png",
+      "size": 10830,
+      "sha1": "083301d493",
+      "context_tail": "hepeu0l4bzxvgnuhbkvahccdkouvbpqapse1eesncrkgdu+purt9wizr5lew"
+    },
+    {
+      "file": "004_asset.png",
+      "mime": "image/png",
+      "size": 23252,
+      "sha1": "5ca42da1f2",
+      "context_tail": "rl+y2ig\\/frx+ysyg037vv+coaqm1hfkpirs\\/xlwmtock8xoax6obbfwmai"
+    },
+    {
+      "file": "005_asset.png",
+      "mime": "image/png",
+      "size": 77810,
+      "sha1": "7d0795db8a",
+      "context_tail": "kqojczsm3odnjedbkcwymfdulzrf56rwq5xphdjk7kmjmob45abc60osqkqc"
+    },
+    {
+      "file": "006_asset.png",
+      "mime": "image/png",
+      "size": 20021,
+      "sha1": "114f5d6123",
+      "context_tail": "hrgoh+gglbuvnw+3f1htod9wnvv7+az1zyttk32xao+vqgtig26fage8x4v2"
+    },
+    {
+      "file": "007_asset.png",
+      "mime": "image/png",
+      "size": 7777,
+      "sha1": "51bd6897cf",
+      "context_tail": "rddd6fi8qkcllmzhn773ozpv0gmxvvqrkgayx+ldh7xj+lblbvdxgd7sidiy"
+    },
+    {
+      "file": "008_asset.png",
+      "mime": "image/png",
+      "size": 16745,
+      "sha1": "8fcf26ac76",
+      "context_tail": "0fw+z1gczxesaaim4nz+h1kgamrnrtmgclwoy8wtpgy0e9qfnw+lrd9pqdyg"
+    },
+    {
+      "file": "009_asset.png",
+      "mime": "image/png",
+      "size": 67218,
+      "sha1": "e20151c69b",
+      "context_tail": "tj8ju+cmtokzrm8rmul4xatfjlpp+\\/dsy865zsso2amknof0ciztxu3ducd"
+    },
+    {
+      "file": "010_asset.png",
+      "mime": "image/png",
+      "size": 11490,
+      "sha1": "9d03f4e3a5",
+      "context_tail": "1xj\\/n11smt8g+whuul9iasqpgbqlgpeof9vaqvwepoh\\/8esbeeqbeeqbee"
+    },
+    {
+      "file": "011_asset.png",
+      "mime": "image/png",
+      "size": 12326,
+      "sha1": "843c41629c",
+      "context_tail": "tqcrc9j9efyq353aiuqsfhvquhfskoouiqhasuefuc4nufzbxmnkhcjajkkq"
+    },
+    {
+      "file": "012_asset.png",
+      "mime": "image/png",
+      "size": 4258,
+      "sha1": "932a79de35",
+      "context_tail": "qkpaq\\/u0s\\/mbnvy4zagpygbf+qj7xejd2ntpn9ctavtkgnrhahck8afaoq"
+    },
+    {
+      "file": "013_asset.png",
+      "mime": "image/png",
+      "size": 1120,
+      "sha1": "85500cd088",
+      "context_tail": "swn374i9n3o\\/hn3y\\/eboff6cbqi4xvz9c0vr0srer0qvgj8pqtbbhoqgtg"
+    },
+    {
+      "file": "014_asset.png",
+      "mime": "image/png",
+      "size": 70386,
+      "sha1": "a182c98fb1",
+      "context_tail": "erpx6deyxhx+smpujdyocodv9ac4aq1pt2oqrp8jd7yyqyavevzdv\\/blu7x"
+    },
+    {
+      "file": "015_asset.png",
+      "mime": "image/png",
+      "size": 135950,
+      "sha1": "751a6ed64d",
+      "context_tail": "evch80yjjhhoio70hisizu0llgnjwxm4wpku1b37wtewloycpqqxovwssm38"
+    },
+    {
+      "file": "016_asset.png",
+      "mime": "image/png",
+      "size": 5329,
+      "sha1": "45f99340b4",
+      "context_tail": "mp6irqu85kgt2g4yz7237z+nked+nlrlu0ztrbuuirvku48kjtbmgwscs8ih"
+    },
+    {
+      "file": "017_asset.png",
+      "mime": "image/png",
+      "size": 18900,
+      "sha1": "b01f8685a9",
+      "context_tail": "sg8s5oesylr5+s7bjbd7oxi9a\\/4ljqknnuus9flhgvbczgu8+\\/juwykjre"
+    },
+    {
+      "file": "018_asset.png",
+      "mime": "image/png",
+      "size": 23987,
+      "sha1": "87252ee357",
+      "context_tail": "pnewwrw9dvgm91xy8jnxgb7vvsucagx3tw0mdoy5xun1zuobkz5awjmmfkbu"
+    },
+    {
+      "file": "019_asset.png",
+      "mime": "image/png",
+      "size": 19636,
+      "sha1": "71f23d5afe",
+      "context_tail": "bm0ekbgcsemtbzhlwypup\\/aom73kwo12pbp8aztggbwophjg7tuwbjs0aqj"
+    },
+    {
+      "file": "020_asset.png",
+      "mime": "image/png",
+      "size": 6567,
+      "sha1": "bdeab47ff2",
+      "context_tail": "e54fagd8kb6cvldthqigiqq8sskjknuk+nxzqsnivcbt54t0qn\\/bm6phx9j"
+    },
+    {
+      "file": "021_asset.png",
+      "mime": "image/png",
+      "size": 18422,
+      "sha1": "2a4dd534a0",
+      "context_tail": "hqmol6hrjjc0b2d6atdhtbrdutdj6ozdjzh5rfpm03oa94d8zu+qo7sqnsmd"
+    },
+    {
+      "file": "022_asset.png",
+      "mime": "image/png",
+      "size": 26028,
+      "sha1": "910f719ea9",
+      "context_tail": "/kayr+zz4jju4eqpt4alpl0jwwubwqfoazhrva2jgklcmnzzxpkwfqu9liwu"
+    },
+    {
+      "file": "023_asset.png",
+      "mime": "image/png",
+      "size": 21791,
+      "sha1": "cb86069e53",
+      "context_tail": "fn7k7hzkil3yjg6hfxbwegbpns9ogiw7fgbzp+sc8z6nfq7yltae0y8keohj"
+    },
+    {
+      "file": "024_asset.png",
+      "mime": "image/png",
+      "size": 5227,
+      "sha1": "775242cc3a",
+      "context_tail": "ad5dxpydxd2dhp8ext\\/dbb\\/frt8dxt9eht\\/cxb\\/eht\\/bxf\\/dbf\\/bx"
+    },
+    {
+      "file": "025_asset.png",
+      "mime": "image/png",
+      "size": 18720,
+      "sha1": "08a7cf76b8",
+      "context_tail": "2eot1sy1zjtr\\/hlikzbwwr9vlflipdezymchvmx7mgooucz7tpkqqbyfkif"
+    },
+    {
+      "file": "026_asset.png",
+      "mime": "image/png",
+      "size": 24901,
+      "sha1": "f5d3f7aa3a",
+      "context_tail": "oymn5fbraqxkjfpgtz1lwzeqr1qp7sfhq0g6gv1qqvjnt97wrlstqc7mwghu"
+    },
+    {
+      "file": "027_asset.png",
+      "mime": "image/png",
+      "size": 22355,
+      "sha1": "4739b477f0",
+      "context_tail": "rtfxozemzqpphkldbt7gicjxonkuhshb4rcclqhkti33y7xovx6fuhxuxwnn"
+    },
+    {
+      "file": "028_asset.png",
+      "mime": "image/png",
+      "size": 41943,
+      "sha1": "bc81cee909",
+      "context_tail": "xp5dozaiekbmcbcsxrbxicttdnxmu92flbn8u2ckcu2iimvl36fsl2qt0chb"
+    },
+    {
+      "file": "029_asset.png",
+      "mime": "image/png",
+      "size": 35811,
+      "sha1": "0c770c6c86",
+      "context_tail": "q0x74ca3jkm9vw300dcdd2f6qduduvopdg9pgdanbd0f3z\\/3f8lafou49fc"
+    },
+    {
+      "file": "030_asset.png",
+      "mime": "image/png",
+      "size": 1254,
+      "sha1": "cee81feed0",
+      "context_tail": "xeprescbdpgpbal+kwhiqeuojh8talqwgcplerye2o1+ok+g7nguus\\/1cct"
+    },
+    {
+      "file": "031_asset.png",
+      "mime": "image/png",
+      "size": 28461,
+      "sha1": "116510b5b3",
+      "context_tail": "\\/\\/hg6nhiqznx22ggq+hobprap9mjlddmv766xerrx99go3mmujddxfbhmw"
+    },
+    {
+      "file": "032_asset.png",
+      "mime": "image/png",
+      "size": 12460,
+      "sha1": "e090790404",
+      "context_tail": "caftrpjyszkexmuhjf4uddei6uuqunmlmatmobmsktrymchj+hutvupuldof"
+    },
+    {
+      "file": "033_asset.png",
+      "mime": "image/png",
+      "size": 12275,
+      "sha1": "e0d11f4c7f",
+      "context_tail": "xqp28w3j7uev14pdfgmwxnyjoa6nzljxm6hj7dst2bmvkderitogkkeeetfl"
+    },
+    {
+      "file": "034_asset.png",
+      "mime": "image/png",
+      "size": 18406,
+      "sha1": "41f6cfd57a",
+      "context_tail": "      app.vh = 0 \\/\\/设置vh的初始值\\r\\n        if (app.dw < app.dh"
+    },
+    {
+      "file": "035_asset.png",
+      "mime": "image/png",
+      "size": 17040,
+      "sha1": "3e9f64c91b",
+      "context_tail": "alhynsay8px8g\\/md4qmql8mhi6eaudecmpaprpqzogtagzv524wx7qxjglo"
+    },
+    {
+      "file": "036_asset.png",
+      "mime": "image/png",
+      "size": 15947,
+      "sha1": "823956fbd7",
+      "context_tail": "yuxq5tptyfzxe+kokpfsmjlhjb+h4oquqbwadgua42qrbcyldtgq2xiiont7"
+    },
+    {
+      "file": "037_asset.png",
+      "mime": "image/png",
+      "size": 19326,
+      "sha1": "10012e4f15",
+      "context_tail": "vgfzgcw3o67qncer3ejfaojuio8vkenp0jcabnpxxv4kmbpwfbdsr\\/vz2j\\"
+    },
+    {
+      "file": "038_asset.png",
+      "mime": "image/png",
+      "size": 10378,
+      "sha1": "6497e1369d",
+      "context_tail": "7vqlfhvkoidssnpldhq9ztmp3xkj0glrgvqynhujqmqdedxekxwnqaz2aaja"
+    },
+    {
+      "file": "039_asset.png",
+      "mime": "image/png",
+      "size": 6609,
+      "sha1": "877463aa75",
+      "context_tail": "nu2bj8qc128azuo\\/sqdv1is1wp2ssbdwskcw688d7msiwyprkjy6njagqrw"
+    },
+    {
+      "file": "040_asset.png",
+      "mime": "image/png",
+      "size": 11770,
+      "sha1": "bfc23ee1d1",
+      "context_tail": "g5je6jz5ilczvlxzpk0nne\\/h5t9oq++xtl0f5motirurm\\/dlfn3d89feg3"
+    },
+    {
+      "file": "041_asset.png",
+      "mime": "image/png",
+      "size": 9579,
+      "sha1": "ef79075957",
+      "context_tail": "nsxzansyzanqyrkgkyvlge6w7o+w\\/zr2d7d635++6\\/lap3nt\\/k+737mi\\"
+    },
+    {
+      "file": "042_asset.png",
+      "mime": "image/png",
+      "size": 47320,
+      "sha1": "45eac64e84",
+      "context_tail": "ldgegeg1sbnm6ed0iywrvymu6bnm6bwv0ys8iihg6eg1wdgs9ikfkb2jlifh"
+    },
+    {
+      "file": "043_asset.png",
+      "mime": "image/png",
+      "size": 50626,
+      "sha1": "a08f68d614",
+      "context_tail": "xjrbjxkobddlvr55iibtksejlegjjzknioxydxjwc5rf6kqjmwr4wzrndlwm"
+    },
+    {
+      "file": "044_asset.png",
+      "mime": "image/png",
+      "size": 48529,
+      "sha1": "f85368308d",
+      "context_tail": "8mrrmr83x+hfm03k90fgwutyj6degupr\\/veucpuqa2imh1nnbvikzslrxxh"
+    },
+    {
+      "file": "045_asset.png",
+      "mime": "image/png",
+      "size": 50084,
+      "sha1": "6ef6147085",
+      "context_tail": "v+rpq3srcrfiha+voduul8l\\/xgqmkar6w9dsa6uojegvxfq4vwf9ogiqkit"
+    },
+    {
+      "file": "046_asset.png",
+      "mime": "image/png",
+      "size": 11720,
+      "sha1": "2da790f0f9",
+      "context_tail": "a7rbbj7x39jjqbmwzmj0p6mosxzj34o4y8flortvv1ucegboiubxwopplkla"
+    },
+    {
+      "file": "047_asset.png",
+      "mime": "image/png",
+      "size": 16799,
+      "sha1": "3b9cfb5573",
+      "context_tail": "3d9t+qxm43m2ifly6rdzv7el\\/45c+jqu8xz5hzp76mwe3cb29enswlosr0w"
+    },
+    {
+      "file": "048_asset.png",
+      "mime": "image/png",
+      "size": 16698,
+      "sha1": "80c955479f",
+      "context_tail": "nu+jbwavbwyfk2i1yiqk4bvmnmklxtc5ljwihp5hbseezlgm+lwgxlrgdyyf"
+    },
+    {
+      "file": "049_asset.png",
+      "mime": "image/png",
+      "size": 14867,
+      "sha1": "0cc80755c4",
+      "context_tail": "vxn0qcxm7zswn8vq3ixvtplgdlvyuyiqqxzyrli08z33h+wb6mkycxs6lviv"
+    },
+    {
+      "file": "050_asset.png",
+      "mime": "image/png",
+      "size": 60245,
+      "sha1": "e2bc3cbdf9",
+      "context_tail": "hwnb656rr4ieqlf8tvysmtpfr9hceaaaaasuvork5cyii=)',\\r\\n      '"
+    },
+    {
+      "file": "051_asset.png",
+      "mime": "image/png",
+      "size": 3439,
+      "sha1": "438ad1b54d",
+      "context_tail": "apn4dyas2vqu+h4p9xp7qdlrw2ran1ce\\/+b3q4b0kn5atrevdrpkfr+\\/zi"
+    }
+  ],
+  "spin": [
+    {
+      "file": "001_asset.png",
+      "mime": "image/png",
+      "size": 563989,
+      "sha1": "443de4236b",
+      "context_tail": " .flymoney11 {\\r\\n      animation: flymoney11 1.55s ease-in "
+    },
+    {
+      "file": "002_asset.gif",
+      "mime": "image/gif",
+      "size": 114010,
+      "sha1": "fe4406f247",
+      "context_tail": "1k3ukgy9r2m3ygjdcqmqihle5ise+ihazjiju4\\/dvcrqcppqcdrpzvd7ypb"
+    }
+  ],
+  "fonts": [
+    {
+      "file": "001_Walibi0615.ttf",
+      "mime": "application/octet-stream",
+      "size": 15844,
+      "sha1": "aac8ff6c6a",
+      "font_family": "Walibi0615",
+      "format": "ttf"
+    }
+  ],
+  "archives": [],
+  "skipped": [
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/wav",
+      "ext": "wav",
+      "size": 48
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 354788
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/wav",
+      "ext": "wav",
+      "size": 5370
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 76217
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 35316
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 25957
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 14628
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 27839
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 28570
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 27839
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 28570
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 26376
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 13000
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 21674
+    },
+    {
+      "reason": "not_image_or_anim",
+      "mime": "audio/mpeg",
+      "ext": "mp3",
+      "size": 11955
+    }
+  ],
+  "stats": {
+    "skipped_wav": 2,
+    "fonts": 1,
+    "images": 51,
+    "spin": 2,
+    "skipped_mp3": 13
+  }
+}

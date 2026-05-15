@@ -1,0 +1,154 @@
+
+    #horizontal {
+      z-index: -1;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      user-select: none;
+      overflow: hidden;
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+    }
+
+    #horizontal .zhuanpan-qvyv {
+      top: 0.5rem;
+      left: -8rem;
+      /* animation: zhuanpan-d1h 1s 1 forwards linear; */
+    }
+
+    #horizontal .zhuanpan-d1 {
+      animation: zhuanpan-d1h 1s 1 forwards linear;
+    }
+    @keyframes zhuanpan-d1h {
+      0% {
+        top: 0.5rem;
+        left: -8rem;
+        transform: scale(1);
+      }
+      50% {
+        top: -2rem;
+        transform: scale(0.6);
+        z-index: 2;
+      }
+      100% {
+        top: -1.5rem;
+        transform: scale(0.6);
+        z-index: 2;
+      }
+    }
+
+    #horizontal .dizuo {
+      top: 5rem;
+      left: 8rem;
+    }
+
+    #horizontal .con {
+      top: 4.2rem;
+      left: 0rem;
+      transform: scale(1);
+    }
+
+    #horizontal .head {
+      top: 1.9rem;
+      left: 8rem;
+      transform: scale(0.9);
+      /* opacity: 0.5; */
+    }
+    #horizontal .spin {
+      top: 6rem;
+      left: 10rem;
+    }
+
+    #horizontal .tiaoqian-f {
+      animation: tiaoqian-fh 1s 1 forwards linear;
+    }
+    @keyframes tiaoqian-fh {
+      85% {
+        top: -1.8rem;
+        left: 12.5rem;
+        transform: scale(0.9);
+        opacity: 1;
+      }
+      100% {
+        top: -1.8rem;
+        left: 12.5rem;
+        transform: scale(0.9);
+        opacity: 0;
+      }
+    }
+
+    #horizontal .siqian-qvyv {
+      display: none;
+      top: 1.5rem;
+      left: 0rem;
+    }
+    #horizontal .siqian-xiaoshi {
+      animation: siqianh 1s 1 forwards linear;
+    }
+    @keyframes siqianh {
+      0% {
+        top: 1.5rem;
+        left: 0rem;
+        transform: scale(1);
+        opacity: 1;
+      }
+      80% {
+        transform: scale(0.4);
+        top: -1.75rem;
+        left: 8.9rem;
+        opacity: 1;
+      }
+      100% {
+        transform: scale(0.4);
+        top: -1.75rem;
+        left: 8.9rem;
+        opacity: 0;
+      }
+    }
+
+    #horizontal .end {
+      top: 0rem;
+    }
+    #horizontal .end-in {
+      top: -0rem;
+    }
+    #horizontal .end-qian {
+      top: 1.5rem;
+      transform: scale(1.2);
+    }
+
+    .wenzi {
+      position: absolute;
+      bottom: 0.2rem;
+      z-index: 70;
+      width: 10rem;
+      height: 0.5rem;
+      font-size: 0.25rem;
+      /* background-color: black; */
+      color: aliceblue;
+      text-align: center;
+      line-height: 0.25rem;
+    }
+    #horizontal .wenzi {
+      width: 100%;
+      font-size: 0.3rem;
+    }
+    .icon {
+      display: none;
+      z-index: 70;
+      position: absolute;
+      bottom: 0.8rem;
+      left: 0.2rem;
+      width: 2rem;
+      height: 2rem;
+      background-image: url();
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+    }
+    #horizontal .icon {
+      top: 0.3rem;
+      left: 0.2rem;
+    }
+  

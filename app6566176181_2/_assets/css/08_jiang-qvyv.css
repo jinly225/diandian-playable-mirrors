@@ -1,0 +1,234 @@
+
+    .jiang-qvyv {
+      z-index: 5;
+      position: absolute;
+      top: 0rem;
+      left: 0.55rem;
+      width: 8.9rem;
+      height: 4.74rem;
+    }
+    .jiang {
+      display: none;
+      position: absolute;
+      width: 1.58rem;
+      height: 1.58rem;
+      /* background-image: url(./images/序列帧/7/1.png); */
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+      transform: scale(1.55);
+    }
+    .jiang1 {
+      top: -0.1rem;
+      left: -0.05rem;
+    }
+    .jiang2 {
+      top: -0.1rem;
+      left: 1.8rem;
+    }
+    .jiang3 {
+      top: -0.1rem;
+      left: 3.62rem;
+    }
+    .jiang4 {
+      top: -0.1rem;
+      left: 5.47rem;
+    }
+    .jiang5 {
+      top: -0.1rem;
+      left: 7.27rem;
+    }
+    .jiang6 {
+      top: 1.48rem;
+      left: -0.05rem;
+    }
+    .jiang7 {
+      top: 1.48rem;
+      left: 1.8rem;
+    }
+    .jiang8 {
+      top: 1.48rem;
+      left: 3.62rem;
+    }
+    .jiang9 {
+      top: 1.48rem;
+      left: 5.47rem;
+    }
+    .jiang10 {
+      top: 1.48rem;
+      left: 7.27rem;
+    }
+    .jiang11 {
+      top: 3.06rem;
+      left: -0.05rem;
+    }
+    .jiang12 {
+      top: 3.06rem;
+      left: 1.8rem;
+    }
+    .jiang13 {
+      top: 3.06rem;
+      left: 3.62rem;
+    }
+    .jiang14 {
+      top: 3.06rem;
+      left: 5.47rem;
+    }
+    .jiang15 {
+      top: 3.06rem;
+      left: 7.27rem;
+    }
+    .tiaoqian-qvyv {
+      z-index: 4;
+      position: absolute;
+      top: 0rem;
+      left: 0.55rem;
+      width: 8.9rem;
+      height: 4.74rem;
+    }
+    .tiaoqian {
+      display: none;
+      position: absolute;
+      width: 1.58rem;
+      height: 1.58rem;
+      background-image: url();
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+      /* transform: scale(1.55); */
+    }
+    .tiaoqian-f {
+      animation: tiaoqian-f 1s 1 forwards linear;
+    }
+    @keyframes tiaoqian-f {
+      85% {
+        top: -7.25rem;
+        left: 5.8rem;
+        transform: scale(0.9);
+        opacity: 1;
+      }
+      100% {
+        top: -7.25rem;
+        left: 5.8rem;
+        transform: scale(0.9);
+        opacity: 0;
+      }
+    }
+
+    .tiaoqian1 {
+      top: 1.58rem;
+      left: 0rem;
+    }
+    .tiaoqian2 {
+      top: 1.58rem;
+      left: 1.82rem;
+    }
+    .tiaoqian3 {
+      top: 1.58rem;
+      left: 3.66rem;
+    }
+    .tiaoqian4 {
+      top: 1.58rem;
+      left: 5.5rem;
+    }
+    .tiaoqian5 {
+      top: 1.58rem;
+      left: 7.3rem;
+    }
+    .guang-qvyv {
+      z-index: 3;
+      position: absolute;
+      top: 0rem;
+      left: 0.55rem;
+      width: 8.9rem;
+      height: 4.74rem;
+    }
+    .guang {
+      display: none;
+      position: absolute;
+      width: 1.58rem;
+      height: 1.58rem;
+      background-image: url();
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+      transform: scale(1.7);
+      animation: guang 0.3s 1 forwards linear;
+    }
+    @keyframes guang {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
+    }
+    .guang-xiaoshi {
+      animation: guang-xiaoshi 0.3s 1 forwards linear;
+    }
+    @keyframes guang-xiaoshi {
+      0% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+      }
+    }
+    .guang1 {
+      top: 0rem;
+      left: 0rem;
+    }
+    .guang2 {
+      top: 0rem;
+      left: 1.82rem;
+    }
+    .guang3 {
+      top: 0rem;
+      left: 3.66rem;
+    }
+    .guang4 {
+      top: 0rem;
+      left: 5.5rem;
+    }
+    .guang5 {
+      top: 0rem;
+      left: 7.3rem;
+    }
+    .guang6 {
+      top: 1.58rem;
+      left: 0rem;
+    }
+    .guang7 {
+      top: 1.58rem;
+      left: 1.82rem;
+    }
+    .guang8 {
+      top: 1.58rem;
+      left: 3.66rem;
+    }
+    .guang9 {
+      top: 1.58rem;
+      left: 5.5rem;
+    }
+    .guang10 {
+      top: 1.58rem;
+      left: 7.3rem;
+    }
+    .guang11 {
+      top: 3.16rem;
+      left: 0rem;
+    }
+    .guang12 {
+      top: 3.16rem;
+      left: 1.82rem;
+    }
+    .guang13 {
+      top: 3.16rem;
+      left: 3.66rem;
+    }
+    .guang14 {
+      top: 3.16rem;
+      left: 5.5rem;
+    }
+    .guang15 {
+      top: 3.16rem;
+      left: 7.3rem;
+    }
+  

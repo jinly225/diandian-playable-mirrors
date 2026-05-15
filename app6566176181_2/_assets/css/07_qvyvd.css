@@ -1,0 +1,75 @@
+
+    .qvyvd {
+      animation: qvyvd 3s 1 forwards linear;
+    }
+    @keyframes qvyvd {
+      0% {
+        top: 0rem;
+      }
+      17.5% {
+        top: -1rem;
+      }
+      25% {
+        top: 0rem;
+      }
+      25.0001% {
+        top: -15.8rem;
+      }
+      50% {
+        top: 0rem;
+      }
+      50.0001% {
+        top: -15.8rem;
+      }
+      75% {
+        top: 0;
+      }
+      75.0001% {
+        top: -15.8rem;
+      }
+      92% {
+        top: 0;
+      }
+      92.0001% {
+        top: -15.8rem;
+      }
+      96% {
+        top: -15rem;
+      }
+      99.999% {
+        top: -15.8rem;
+      }
+      100% {
+        top: 0;
+      }
+    }
+
+    .zhuanpan1d {
+      animation: zhuanpan1d 4s 1 forwards ease;
+    }
+    @keyframes zhuanpan1d {
+      0% {
+        transform: rotate(0);
+      }
+      90% {
+        transform: rotate(1730deg);
+      }
+      100% {
+        transform: rotate(1710deg);
+      }
+    }
+    .zhuanpan1x {
+      animation: zhuanpan1x 4s 1 forwards ease;
+    }
+    @keyframes zhuanpan1x {
+      0% {
+        transform: rotate(0);
+      }
+      90% {
+        transform: rotate(-1820deg);
+      }
+      100% {
+        transform: rotate(-1800deg);
+      }
+    }
+  

@@ -1,0 +1,70 @@
+
+<script>
+                                    window.addEventListener("DOMContentLoaded", (function() {
+                                        window.dispatchEvent(new Event("resize"))
+                                    }))
+                                </script>
+<script>
+                                    window.addEventListener("DOMContentLoaded", (function() {
+                                        window.dispatchEvent(new Event("resize"))
+                                    }))
+                                </script>
+<script>
+                                    window.addEventListener("DOMContentLoaded", (function() {
+                                        window.dispatchEvent(new Event("resize"))
+                                    }))
+                                </script>
+<!DOCTYPE html>
+
+<html lang="en">
+<head><script>
+/* ★ 本地化 shim — AppLovin + Vungle Dapi playable     (v1: 2026-05-12)
+ *
+ * 卡 "Loading Playable Ads" 的根因:
+ *   - splash 是大 JS 里硬塞的 <div id="loading"> + <p class="loadTxt">Loading Playable Ads</p>
+ *   - 移除函数 window.removeLoadIng() 定义了但只在 mraid 'ready' 事件里才被调
+ *   - 本地 file:// 没 mraid SDK,所以 splash 永远不移
+ *   - 但游戏本体已经在 #loading 后面正常 init/render(canvas 满铺)
+ *
+ * 修复:DOMContentLoaded 后等 2.5s(给游戏时间 init canvas)→ 直接 DOM remove #loading。
+ * 由 playable_mirror.py 在识别到 dapi.js + al_renderHtml + "Loading Playable Ads" splash 时自动注入。
+ */
+(function () {
+  function killSplash() {
+    try {
+      var el = document.getElementById("loading");
+      if (el) {
+        el.style.display = "none";
+        if (el.remove) el.remove();
+      }
+    } catch (_) {}
+    // 也调原生 removeLoadIng,清掉它内部的 setInterval(loadCount 那个)
+    try { window.removeLoadIng && window.removeLoadIng(); } catch (_) {}
+  }
+  function schedule() {
+    // 2.5s 让 Cocos / 游戏引擎初始化 canvas
+    setTimeout(killSplash, 2500);
+    // 兜底:5s 再杀一次,避免 init 慢机器画面没出
+    setTimeout(killSplash, 5000);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", schedule);
+  } else {
+    schedule();
+  }
+})();
+</script>
+<base href="./">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Document</title>
+<script src="2fe3fd_dapi.js"></script><script src="2fe3fd_dapi.js"></script><script src="2fe3fd_dapi.js"></script></head>
+<body>
+<script>
+                function al_renderHtml(obj) {
+                  document.write(obj.html);
+                }
+              </script>
+<script src="9e7347_87278a4fa46e7b93574834bec9394f04782128a2_v1_js_load.js"></script>
+</body>
+</html>

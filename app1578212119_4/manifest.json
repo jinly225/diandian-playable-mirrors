@@ -1,0 +1,25 @@
+{
+  "source_url": "https://adinsights-1258892624.oss-accelerate.aliyuncs.com/htmls/2025/9/29/x_html_e890bef1f0b71dd6888ca3b357ddc186.html?Expires=1778527441&OSSAccessKeyId=LTAI5tHWzf4ZNhfdSN9byaJb&Signature=A7M%2Fd1LlHAGFfnN93VhwtglI5OY%3D&preview=true&previewlayer=0",
+  "fetched_at": "2026-05-11T22:24:49.713135",
+  "html_size": 1615,
+  "html_content_type": "text/html",
+  "html_inline_only": false,
+  "resources": [
+    {
+      "ref": "https://oversea-playable-public-resource.oss-cn-hongkong.aliyuncs.com/htmls/ironsource_new/dapi.js",
+      "url": "https://oversea-playable-public-resource.oss-cn-hongkong.aliyuncs.com/htmls/ironsource_new/dapi.js",
+      "local": "2fe3fd_dapi.js",
+      "size": 8091,
+      "content_type": "application/javascript"
+    },
+    {
+      "ref": "https://res1.applovin.com/oea043d3/b33e9863f035f8a6fcfcbb537e156a8a2476f444_v1_js_load.js",
+      "url": "https://res1.applovin.com/oea043d3/b33e9863f035f8a6fcfcbb537e156a8a2476f444_v1_js_load.js",
+      "local": "42e5d0_b33e9863f035f8a6fcfcbb537e156a8a2476f444_v1_js_load.js",
+      "size": 4753265,
+      "content_type": "application/octet-stream"
+    }
+  ],
+  "index_html": "index.html",
+  "rewrite_count": 2
+}
